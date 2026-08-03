@@ -1,8 +1,11 @@
 # Hi there, I'm Nur Dalila Hanan 👋
 
 🎓 **Master of Data Science & Analytics** @ Universiti Kebangsaan Malaysia (UKM)
+
 📊 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
+
 💼 Aspiring **Data Analyst | Business Intelligence | Business Analyst**
+
 🌱 Currently building my portfolio through real-world analytics and dashboard projects.
 
 ---
